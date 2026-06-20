@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Counter</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #111827;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      text-align: center;
+      background: #1f2937;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.4);
+    }
+
+    h1 {
+      color: #2dd4bf;
+      margin-bottom: 20px;
+    }
+
+    #counter {
+      font-size: 60px;
+      font-weight: bold;
+      margin: 20px 0;
+      color: white;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 15px;
+      justify-content: center;
+    }
+
+    button {
+      padding: 12px 24px;
+      border: none;
+      border-radius: 10px;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    #increment {
+      background: #10b981;
+    }
+
+    #increment:hover {
+      background: #059669;
+    }
+
+    #decrement {
+      background: #ef4444;
+    }
+
+    #decrement:hover {
+      background: #dc2626;
+    }
+
+    #reset {
+      background: #6b7280;
+    }
+
+    #reset:hover {
+      background: #4b5563;
+    }
+  </style>
+</head>
+<body style="display:flex; flex-direction:column; align-items:center; justify-content:center; height:100vh;">
+  
+  <h1>Counter</h1>
+  <div id="counter">0</div>
+
+  <div style="display:flex; gap:10px; margin-top:20px;">
+    <button id="increment">Increment</button>
+    <button id="decrement">Decrement</button>
+  </div>
+
+  <script src="1.js"></script>
+</body>
+</html>
